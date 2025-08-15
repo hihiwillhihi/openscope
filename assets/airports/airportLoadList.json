@@ -287,8 +287,7 @@
         "icao": "kmsp",
         "level": "hard",
         "name": "Minneapolis/St. Paul International Airport",
-        "premium": false,
-        "disabled": true
+        "premium": false
     },
     {
         "icao": "kokc",
